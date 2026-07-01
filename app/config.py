@@ -24,9 +24,9 @@ class Settings(BaseSettings):
     whatsapp_notify_to: str = ""
 
     upload_dir: str = "uploads"
-    base_url: str = "http://localhost:8000"
+    base_url: str = ""
 
-    cors_origins: str = "http://localhost:5173,http://localhost:3000"
+    cors_origins: str = "http://localhost:5173,http://localhost:3000,https://chat-box-backend-pearl.vercel.app/"
 
 
 @lru_cache
